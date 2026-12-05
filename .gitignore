@@ -1,0 +1,23 @@
+# raw dataset files
+/data/raw/*.csv
+
+# python environment
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# system files
+.DS_Store
+Thumbs.db
+
+# editor settings
+.vscode/
